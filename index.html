@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Daffa</title>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h3 class="logo">Daffa</h3>
+  <ul>
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#profile">Profil</a></li>
+    <li><a href="#hobi">Hobi</a></li>
+    <li><a href="#sosial">Sosial</a></li>
+    <li><a href="#projects">Proyek</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER / HOME -->
+<header>
+  <section id="home" class="active">
+    <img src="dapa.jpg" alt="Foto Profil" class="home-img">
+    <h2><span class="highlight">Halo, Saya Daffa</span> 👋</h2>
+    <p>Mahasiswa yang sedang belajar dan berkembang dalam dunia teknologi dan desain.</p>
+  </section>
+</header>
+
+<!-- PROFIL -->
+<section id="profile" class="profile">
+  <h2>Profil Saya</h2>
+  <img src="FOTOKUH.jpg" width="200" alt="Foto Profil">
+  <p>Saya adalah mahasiswa Teknik Komputer semester 3 yang suka berpetualang dan belajar ngoding.</p>
+  
+  <h3>Pendidikan</h3>
+  <ul>
+    <li>SMKN 2 LAMONGAN, jurusan Teknik komputer dan jaringan</li>
+    <li>sedang berkuliah di Universitas muhammadiyah  lamongan, Teknik Komputer, Semester 3</li>
+  </ul>
+  
+  <h3>Keterampilan</h3>
+  <ul>
+    <li>java (sedikit)</li>
+    <li>suka belajar</li>
+  </ul>
+  
+  <h3>Tujuan</h3>
+  <p>Ingin mengembangkan aplikasi dan website yang bermanfaat bagi masyarakat serta terus belajar teknologi baru.</p>
+</section>
+
+<!-- HOBI -->
+<section id="hobi" class="hobi">
+  <h2>Hobi Saya</h2>
+  <ul>
+    <li><strong>Ngoding</strong> – Membuat website dan aplikasi sederhana, belajar framework baru.</li>
+    <li><strong>Mendaki Gunung</strong> – Menyukai alam dan tantangan, sudah mendaki 5 gunung.</li>
+    <li><strong>Olahraga</strong> – Sepak bola, futsal, dan jogging setiap pagi.</li>
+    <li><strong>Fotografi</strong> – Suka memotret alam dan teman-teman saat traveling.</li>
+    <li><strong>Gaming</strong> – Game strategi dan edukasi untuk hiburan sekaligus belajar logika.</li>
+  </ul>
+</section>
+
+<!-- SOSIAL -->
+<section id="sosial" class="sosial">
+  <h2>Media Sosial</h2>
+  <a href="https://www.instagram.com/dafalifiansyah/" target="_blank" class="ig-btn">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+  </a>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2>Proyek Terbaru</h2>
+  <ul>
+    <li>
+      <strong>Website Toko Online</strong> – HTML, CSS, JavaScript
+      <p>Sebuah toko online sederhana untuk latihan full stack dasar. Memiliki fitur keranjang belanja dan form checkout.</p>
+    </li>
+    <li>
+      <strong>Blog Pribadi</strong> – WordPress Responsive
+      <p>Blog untuk berbagi pengalaman belajar ngoding dan tips produktivitas.</p>
+    </li>
+    <li>
+      <strong>Aplikasi To-Do List</strong> – JavaScript + LocalStorage
+      <p>Aplikasi untuk manajemen tugas harian, menyimpan data secara lokal di browser.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- JAVASCRIPT -->
+<script>
+  // Membuat navigasi klik berpindah ke section dan highlight section aktif
+  const navLinks = document.querySelectorAll('.navbar a');
+  const sections = document.querySelectorAll('section');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      const target = link.getAttribute('href').replace('#', '');
+      
+      sections.forEach(sec => sec.classList.remove('active'));
+      document.getElementById(target).classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
